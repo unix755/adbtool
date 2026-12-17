@@ -456,8 +456,8 @@ com.huawei.rcsserviceapplication
 # HwHiAIDSEngine
 com.huawei.recsys
 
-# RegService
-#com.huawei.regservice
+# 移动遥测组件
+com.huawei.regservice
 
 # RemotePassword
 com.huawei.remotepassword
@@ -565,11 +565,11 @@ com.tencent.qqlivehuawei
 # 屏幕朗读
 com.bjbyhd.screenreader_huawei
 
-# AutoRegSms
-#com.huawei.android.AutoRegSms
+# 电信遥测组件(短信)
+com.huawei.android.AutoRegSms
 
-# UEInfoCheck
-#com.huawei.android.UEInfoCheck
+# 电信遥测组件(数据)
+com.huawei.android.UEInfoCheck
 
 # 熄屏显示
 #com.huawei.aod
