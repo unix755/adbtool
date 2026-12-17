@@ -1,8 +1,8 @@
 module adbtool
 
-go 1.25.4
+go 1.26
 
 require (
 	github.com/unix755/xtools v1.1.6
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 )
